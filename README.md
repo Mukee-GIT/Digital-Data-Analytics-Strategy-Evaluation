@@ -11,7 +11,8 @@ This project evaluates the digital and data analytics transformation of **Singap
 ## 🏗️ Data Ecosystem & Business Outcomes
 Singapore Airlines integrates real-time operational telemetry, customer loyalty data, and external environmental feeds to drive measurable performance across four primary streams:
 
-![SIA's Data Ecosystem Sources, Analytics Platform, and Business Outcomes](images/sia-data-ecosystem.png)
+<img width="452" height="238" alt="Figure2" src="https://github.com/user-attachments/assets/0bc26951-de5e-4df4-9240-8e97460bd250" />
+
 
 | Data Source | Analytics & Platform Layer | Quantifiable Business Outcome |
 | :--- | :--- | :--- |
@@ -25,7 +26,7 @@ Singapore Airlines integrates real-time operational telemetry, customer loyalty 
 ## ⏳ Digital Transformation Timeline (2013–2023)
 SIA's digital architecture evolved over a decade from legacy mainframe migration to structured Generative AI governance:
 
-![Singapore Airlines Key Digital Transformation Milestones (2013–2023)](images/sia-transformation-timeline.png)
+<img width="1384" height="730" alt="Figure1" src="https://github.com/user-attachments/assets/ab3b2bae-5634-4a7b-98f8-8b492c2ce16c" />
 
 * **2013 – Cloud Migration:** Phased out legacy mainframes and adopted open APIs for rapid partner integration.
 * **2018 – Digital Innovation Blueprint:** Partnered with EDB, CAAS, A*STAR, and NUS to align corporate strategy with Singapore's National AI Strategy.
@@ -52,5 +53,4 @@ Technology deployment alone does not guarantee sustained leadership. Evaluation 
 
 ## 📄 Full Report & License
 * **Full Analysis:** Full academic report available upon request.
-* **Copyright:** © 2026 Mukeshraj — All Rights Reserved. Published for portfolio and showcase purposes only.<img width="452" height="238" alt="Figure2" src="https://github.com/user-attachments/assets/0bc26951-de5e-4df4-9240-8e97460bd250" />
-<img width="1384" height="730" alt="Figure1" src="https://github.com/user-attachments/assets/ab3b2bae-5634-4a7b-98f8-8b492c2ce16c" />
+* **Copyright:** © 2026 Mukeshraj — All Rights Reserved. Published for portfolio and showcase purposes only.
