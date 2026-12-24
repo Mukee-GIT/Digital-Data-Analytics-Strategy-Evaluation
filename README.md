@@ -52,5 +52,5 @@ Technology deployment alone does not guarantee sustained leadership. Evaluation 
 ---
 
 ## 📄 Full Report & License
-* **Full Analysis:** Full academic report available upon request.
+* **Full Analysis:** Full project report available upon request.
 * **Copyright:** © 2026 Mukeshraj — All Rights Reserved. Published for portfolio and showcase purposes only.
