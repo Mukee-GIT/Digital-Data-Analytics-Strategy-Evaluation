@@ -4,7 +4,7 @@
 |---|---|
 | Viewing this project | Personal or commercial reuse |
 | Reviewing it for recruitment or evaluation | Copying, sharing or redistributing |
-| Linking to this repository | Modifying or creating derivative works |
+ Modifying or creating derivative works |
 | | Selling or sublicensing |
 
 ---
